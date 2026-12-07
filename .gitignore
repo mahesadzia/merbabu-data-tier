@@ -1,0 +1,4 @@
+﻿insert_500k.sql
+*.log
+__pycache__/
+*.pyc
