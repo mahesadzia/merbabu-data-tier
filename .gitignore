@@ -1,4 +1,5 @@
 ﻿insert_500k.sql
+db_merbabu_base_camp.sql
 *.log
 __pycache__/
 *.pyc
