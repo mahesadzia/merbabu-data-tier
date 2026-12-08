@@ -1,6 +1,1 @@
-﻿insert_500k.sql
-db_merbabu_base_camp.sql
-*.log
-__pycache__/
-*.pyc
-seed_500k_full.sql
+﻿seed_500k_full.sql
