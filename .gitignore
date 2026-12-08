@@ -3,3 +3,4 @@ db_merbabu_base_camp.sql
 *.log
 __pycache__/
 *.pyc
+seed_500k_full.sql
